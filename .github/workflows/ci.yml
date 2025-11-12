@@ -41,12 +41,12 @@ jobs:
       - name: Publish self-contained
         run: dotnet publish -v normal -c Release -o publishSC -r ${{ matrix.runtime }} --self-contained -p:PublishTrimmed=true gitco.NET/gitco.NET.csproj
       - name: Upload framework-dependent
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: gitco_${{ matrix.runtime }}${{ matrix.extension }}
           path: publishFD/gitco${{ matrix.extension }}
       - name: Upload self-contained
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: gitco_${{ matrix.runtime }}_self-contained${{ matrix.extension }}
           path: publishSC/gitco${{ matrix.extension }}
