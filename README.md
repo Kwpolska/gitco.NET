@@ -11,7 +11,7 @@ Linux users might also want to check out the original
 [gitco Ruby script](https://github.com/Kwpolska/gitco) (but the .NET version
 works too, and is probably nicer/faster/more resilient).
 
-![gitco](https://github.com/Kwpolska/gitco.NET/raw/master/gitco.png)
+![gitco](https://github.com/Kwpolska/gitco.NET/raw/main/gitco.png)
 
 Configuration
 -------------
@@ -19,12 +19,12 @@ Configuration
 Gitco.NET can be configured via environment variables:
 
 * `GITCO_QUICK_BRANCH_KEY` — key that can be used to quickly choose a branch, defaults to `M`
-* `GITCO_QUICK_BRANCH_NAME` — the branch that can be quickly chosen, defaults to `master`
+* `GITCO_QUICK_BRANCH_NAME` — the branch that can be quickly chosen, defaults to `main`
 
 License
 -------
 
-Copyright © 2014-2023, Chris Warrick.
+Copyright © 2014-2025, Chris Warrick.
 All rights reserved.
 
 Redistribution and use in source and binary forms, with or without

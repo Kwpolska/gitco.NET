@@ -8,7 +8,7 @@ jobs:
       fail-fast: false
       matrix:
         dotnet-version:
-          - '6.0.x'
+          - '10.0.x'
         image:
           - windows-latest
           - ubuntu-latest
@@ -21,7 +21,7 @@ jobs:
             runtime: linux-x64
             extension: ""
           - image: macos-latest
-            runtime: osx-x64
+            runtime: osx-arm64
             extension: ""
     runs-on: ${{ matrix.image }}
     steps:

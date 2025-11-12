@@ -1,6 +1,6 @@
 /*
  * gitco.NET
- * Copyright © 2014-2023, Chris Warrick. All rights reserved.
+ * Copyright © 2014-2025, Chris Warrick. All rights reserved.
  * Licensed under the 3-clause BSD license. See /LICENSE for details.
  */
 
@@ -83,9 +83,9 @@ public class ExtractBranchListFromGitOutputTests
   {
     var gitLines = new List<string>
     {
-      "  master",
+      "  main",
       "* secondary",
-      "  remotes/origin/HEAD -> origin/master",
+      "  remotes/origin/HEAD -> origin/main",
       "  remotes/origin/secondary",
       "  remotes/origin/foo",
       "  foo",
@@ -105,7 +105,7 @@ public class ExtractBranchListFromGitOutputTests
       new Branch("folder/two", IsRemote: true),
       new Branch("foo"),
       new Branch("HEAD", IsRemote: true),
-      new Branch("master"),
+      new Branch("main"),
       new Branch("secondary", IsCurrent: true),
     };
 

@@ -1,6 +1,6 @@
 /*
  * gitco.NET
- * Copyright © 2014-2023, Chris Warrick.
+ * Copyright © 2014-2025, Chris Warrick.
  * All rights reserved.
  *
  * Redistribution and use in source and binary forms, with or without
@@ -148,7 +148,7 @@ public static class Program
     var branches = BuildBranchListWithExit(includeRemote);
 
     var quickBranchKey = Environment.GetEnvironmentVariable("GITCO_QUICK_BRANCH_KEY") ?? "M";
-    var quickBranchName = Environment.GetEnvironmentVariable("GITCO_QUICK_BRANCH_NAME") ?? "master";
+    var quickBranchName = Environment.GetEnvironmentVariable("GITCO_QUICK_BRANCH_NAME") ?? "main";
 
     while (true)
     {
@@ -157,7 +157,7 @@ public static class Program
 
       Console.ForegroundColor = ConsoleColor.DarkCyan;
       Console.WriteLine(
-        $"\nnumber → select    {quickBranchKey} → {quickBranchName}    R → show remote branches    /QUERY → filter");
+        $"\nnumber = select    {quickBranchKey} = {quickBranchName}    R = show remote branches    /QUERY = filter");
       Console.ForegroundColor = ConsoleColor.Cyan;
       Console.Write("> ");
       Console.ResetColor();
